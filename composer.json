@@ -16,7 +16,7 @@
         "ext-json": "*",
         "ext-mbstring": "*",
         "mpdf/mpdf": "^8.2",
-        "firebase/php-jwt": "^6.0",
+        "firebase/php-jwt": "^7.0",
         "predis/predis": "^2.0"
     },
     "autoload": {
